@@ -1,0 +1,101 @@
+{
+  "contacts": 41188,
+  "conversion_rate": 0.11265417111780131,
+  "tests": {
+    "cellular_vs_telephone": {
+      "group_a": "cellular",
+      "group_b": "telephone",
+      "rate_a": 0.14737607099143207,
+      "rate_b": 0.05231321457059293,
+      "uplift_pp": 9.506285642083915,
+      "ci95_pp": [
+        8.948399479868485,
+        10.064171804299344
+      ],
+      "relative_uplift": 1.817186292242826,
+      "z": 29.381441093790954,
+      "p_value": 9.481264285591046e-190
+    },
+    "prev_success_vs_never_contacted": {
+      "group_a": "success",
+      "group_b": "nonexistent",
+      "rate_a": 0.651128914785142,
+      "rate_b": 0.08832213255349661,
+      "uplift_pp": 56.280678223164536,
+      "ci95_pp": [
+        53.742405197780194,
+        58.81895124854888
+      ],
+      "relative_uplift": 6.372205538524039,
+      "z": 65.59827180927208,
+      "p_value": 0.0
+    },
+    "one_call_vs_4plus": {
+      "group_a": "1",
+      "group_b": "4+",
+      "rate_a": 0.13037070626913047,
+      "rate_b": 0.07269155206286837,
+      "uplift_pp": 5.76791542062621,
+      "ci95_pp": [
+        5.002382292316492,
+        6.533448548935929
+      ],
+      "relative_uplift": 0.7934780943510111,
+      "z": 13.302088923795896,
+      "p_value": 2.2509056927943687e-40
+    },
+    "month_chi_square": {
+      "chi2": 3101.149351411678,
+      "dof": 9,
+      "p_value": 0.0
+    }
+  },
+  "lead_scoring_models": {
+    "Logistic Regression": {
+      "roc_auc": 0.8035058322981692,
+      "pr_auc": 0.4679006059721797
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.8110676407692187,
+      "pr_auc": 0.4865881186567058
+    }
+  },
+  "best_model": "Gradient Boosting",
+  "top20_share_of_conversions": 0.6623563218390804,
+  "top20_lift": 3.312317713057676,
+  "profit_assumptions": {
+    "cost_per_call": 10.0,
+    "value_per_conversion": 120.0
+  },
+  "optimal_call_pct": 30,
+  "optimal_profit": 86770.0,
+  "optimal_share_of_conversions": 0.7413793103448276,
+  "profit_call_everyone": 43470.0,
+  "profit_uplift_vs_call_all": 0.9960892569588222,
+  "share_of_contacts_with_4plus_calls": 0.18536952510439933,
+  "test_set_size": 12357,
+  "calls_per_conversion_random": 8.877155172413794,
+  "calls_per_conversion_top20": 2.680043383947939,
+  "sensitivity_optimal_call_pct_by_cost": {
+    "cost_5": {
+      "optimal_call_pct": 65,
+      "profit": 109600.0,
+      "profit_if_call_all": 105255.0
+    },
+    "cost_10": {
+      "optimal_call_pct": 30,
+      "profit": 86770.0,
+      "profit_if_call_all": 43470.0
+    },
+    "cost_15": {
+      "optimal_call_pct": 20,
+      "profit": 73575.0,
+      "profit_if_call_all": -18315.0
+    },
+    "cost_20": {
+      "optimal_call_pct": 15,
+      "profit": 63120.0,
+      "profit_if_call_all": -80100.0
+    }
+  }
+}

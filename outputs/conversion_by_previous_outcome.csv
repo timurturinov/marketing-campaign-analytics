@@ -1,0 +1,4 @@
+poutcome,contacts,conversions,conversion_rate,ci_low,ci_high
+nonexistent,35563,3141,0.0883,0.0854,0.0913
+failure,4252,605,0.1423,0.1321,0.1531
+success,1373,894,0.6511,0.6255,0.6759
