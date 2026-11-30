@@ -36,7 +36,7 @@
 ## Lead-scoring model
 
 - Target: did the customer open a term deposit?
-- **Excluded `duration` (call length)** on purpose: it is only known after the call has ended, so using it would leak the answer into the model and make it useless for deciding *whom* to call. Many public notebooks report ~0.93 AUC by including it.
+- **Excluded `duration` (call length)** on purpose: it is only known after the call has ended, so using it would leak the answer into the model and make it useless for deciding *whom* to call. With `duration` included, the same model scores ROC-AUC 0.95 — impressive on paper, useless in practice.
 - Gradient Boosting **ROC-AUC 0.81** (PR-AUC 0.49) vs. Logistic Regression 0.80 on a stratified 30% test set.
 
 **Budget sensitivity** (value per sale fixed at €120):
