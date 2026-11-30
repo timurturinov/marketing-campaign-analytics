@@ -3,6 +3,7 @@
 **Business question:** a bank's call centre ran a direct-marketing campaign (41,188 contacts) to sell term deposits. Only **11.3%** of contacts converted. Which channel, timing and customers convert best, how many follow-up calls are worth it, and how should the next campaign's budget be spent?
 
 **Stack:** Python · pandas · SciPy / statsmodels (hypothesis testing) · scikit-learn (lead scoring) · Matplotlib
+
 **Data:** [Bank Marketing dataset, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/222/bank+marketing) — real campaign data from a Portuguese bank, May 2008 – Nov 2010 (Moro et al., 2014).
 
 ---
